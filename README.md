@@ -7,4 +7,4 @@
 <br>项目代码整体还是比较简单入门的，并没有什么难点</br>
 
 # 启动交互界面
-streamlit run app.py
+在main.py文件下的终端输入streamlit run main.py
